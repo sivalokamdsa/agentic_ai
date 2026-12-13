@@ -1,0 +1,19 @@
+Message(id='msg_011ChxuAYgKecg4gVDZVuzwM',
+ container=None, 
+ content=[
+    ThinkingBlock(signature='CAQSnAcKEAgUGAI4AUIIdGhpbmtpbmcSDHUg6+KIYk2i4SN5IhoMULHSywdVGrKK5r5MIjB7m61sWUwmKpxUCU5XDXWu77c8mK8CZhs1lezFS3c9PO5C1Q36bgKcC4zpHGTwGc4quQa8x+/5Ra5ttEBtaPnWAPAKZokEsBJbDxC0R8/KIm5zpJDMu3E9hLF5fJi2lUNrSzViQnWtDJaWn5K6JvIxulmP8xZjw2LHHJiYEi5NppeKhe0lm/E0PWbYcxa2PKyEKWj/y69Lcb8KUGiNG06hCnwpvaJaxGFiQGLrinJTlPF6YJasX3o7hVJcCFlL7W15Dc9VLXvQDDC0jUQz9NErdDaK9Hw0lclfsMgijEKdAiYyAItBO3aI3Li/9qEH6DvQo8bOv9ljDvZCQCxqOylfMsiYnysON7pTFVYlG4rQbdXsr9CZCwByj9DAkPaOT4hdsKqOPsyJYtytdw0XBE3LYL1mYP99XaqrWBl2NYLGohuiFf1ZqHlH1iY+RFa5ibznFyoGeNT9MJjGCUJlUpxBygiGxBdtwlzA+RrqlWgnHvBnqIUVtnbP8Lw5WOn4NXu0Ttjix5G5QVFC4nj+clMfzuC8Ti1sAuYyNdyoRL9EI8oI3zxTZmF05WxkrPP7Vvr/5vaMFC15zIYcfvxApOjVVnrKaiAzVpJ9iu3ds8cyV2mqB/rFBJ1YpzXENcdGwhUZEG1kNaQ2fX6+KSLhwyb4HRdZvLtGsRMHh+kLAfVQen3FwXuvU10+SC8JV2BHKuZn55QKBwVg6Q3I21wDyM4hLIrCJteMBvfhpiSRY6BFpcR7c2tYpfeLT43lG5ajAoZ6VdwXM6AhS+a6BGFl7yrgTHrtmgN/OUY5NJ1NXNNelDnp4DiI/bsxThiB5P+MRDjBEroIe7uyimGKv163tDvS2AJW6kmNamYBbRtBPxwM/SJYJ4fsjIFlv6ERX/f+HeL9DDvz3BScJxuxVOKxA59MY8UmiaAvpRoIhq0Fm+4UBBU+oxbmr7k3hy55YhKsSjIN98JmS2lKKTZE6Ocj4VrP1QXv0Kg/Fc6Ij2F+/3q7D/+6ZhojrYDZ0z4Thb8/gAeArR5kU096TAiQQyBj2UPdfXAopfj5obhRTeGfjIce3ABMENoDkO1iSUk1iM18lv7X/IWN4i3yT6EkEYjzWv6rA1oOt5Qc4HDheI2vJ27K2poAyWh6ThurFvLmD0KPBgk7L5eAiBZzUSheTPAYAQ==', thinking='', 
+    type='thinking'), 
+   TextBlock(citations=None, text="Assuming you mean where the New Year arrives first, it's Kiribati, whose Kiritimati (Christmas Island) in the Line Islands is the first place to welcome it, at UTC+14.", 
+   type='text')]
+   ,
+    diagnostics=None, 
+    model='claude-sonnet-5-5', 
+    role='assistant', 
+    stop_details=None, 
+    stop_reason='end_turn', 
+    stop_sequence=None, 
+    type='message', 
+    usage=Usage(cache_creation=CacheCreation(ephemeral_1h_input_tokens=0, ephemeral_5m_input_tokens=0), 
+    cache_creation_input_tokens=0, cache_read_input_tokens=0, inference_geo='global', input_tokens=23, output_tokens=188, 
+    output_tokens_details=OutputTokensDetails(thinking_tokens=121), 
+    server_tool_use=None, service_tier='standard', speed='standard'))
